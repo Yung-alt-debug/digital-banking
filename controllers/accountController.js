@@ -178,7 +178,7 @@ exports.getAccountById = async (req, res) => {
 
 // @desc    Get account by customer ID
 
-exports.getAccountByCustomer = async (req, res) => {
+exports.getAccountByCustomerId = async (req, res) => {
 
   try {
 

@@ -13,10 +13,8 @@ const app = express();
 app.use(express.json());
 
 // Connect to MongoDB
-mongoose.connect(process.env.MONGO_URI, {
-  useNewUrlParser: true,
-  useUnifiedTopology: true,
-});
+require('./config/database')();
+
 
 // Use routes
 app.use('/api/auth', require('./routes/authRoutes'));
@@ -25,5 +23,5 @@ app.use('/api/customers', require('./routes/customerRoutes'));
 app.use('/api/accounts', require('./routes/accountRoutes'));
 
 app.listen(process.env.PORT, () => {
-    console.log('server running on port ${process.env.PORT}');
+    console.log(`server running on port ${process.env.PORT}`);
 });

@@ -84,7 +84,7 @@ const accountSchema = new mongoose.Schema(
 
 // ✅ Prevent duplicate account numbers (extra safety)
 
-accountSchema.index({ accountNumber: 1 }, { unique: true });
+// accountSchema.index({ accountNumber: 1 }, { unique: true });
 
 // ✅ Static method to generate account number
 

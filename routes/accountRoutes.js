@@ -5,12 +5,11 @@ const { protect, authorizeRoles } = require('../middleware/authMiddleware');
 
 
 // * ACCOUNT ROUTES
-router.post('/account', protect, accountController.createAccount);
+router.post('/account', accountController.createAccount);
 router.get('/account', authorizeRoles('admin'), accountController.getAllAccounts);
-router.get('/account/customer/:customerId', protect, accountController.getAccountByCustomerId);
-router.get('/account/:id', protect, accountController.getAccountById);
-router.post('/fund/:id', protect, accountController.fundAccount);
-router.post('/withdraw/:id', protect, accountController.withdrawFromAccount);
-router.delete('/account/:id', protect, accountController.deleteAccount);
+router.get('/account/customer/:customerId', accountController.getAccountByCustomerId);
+router.get('/account/:id', accountController.getAccountById);
+router.post('/fund/:id', accountController.creditAccount);
+router.post('/withdraw/:id', accountController.debitAccount);
 
 module.exports = router;

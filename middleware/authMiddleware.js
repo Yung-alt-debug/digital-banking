@@ -135,4 +135,4 @@ module.exports = {
   protect,
   authorizeRoles
 };
-exports.authorizeRoles = authorizeRoles;
+// exports.authorizeRoles = authorizeRoles;

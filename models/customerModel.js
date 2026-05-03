@@ -86,7 +86,7 @@ const customerSchema = new mongoose.Schema({
 });
 
 // Index for faster queries
-customerSchema.index({ email: 1 });
-customerSchema.index({ phoneNumber: 1 });
+// customerSchema.index({ email: 1 });
+// customerSchema.index({ phoneNumber: 1 });
 
 module.exports = mongoose.models.Customer || mongoose.model('Customer', customerSchema);
